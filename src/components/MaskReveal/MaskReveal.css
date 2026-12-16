@@ -1,0 +1,22 @@
+.mask-reveal-fullbleed {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: var(--z-portrait);
+  pointer-events: auto;
+  touch-action: pan-y;
+}
+
+.mask-reveal-fullbleed--interactive {
+  touch-action: none;
+}
+
+.mask-reveal-fullbleed__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}

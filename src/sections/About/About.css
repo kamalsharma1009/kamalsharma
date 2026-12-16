@@ -1,0 +1,177 @@
+.about {
+  position: relative;
+  padding-block: clamp(5rem, 10vw, 8.5rem);
+  background: linear-gradient(180deg, var(--black) 0%, var(--bg-secondary) 55%, var(--black) 100%);
+  border-top: 1px solid var(--border);
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(2.5rem, 6vw, 6rem);
+  align-items: center;
+}
+
+.about__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent-red);
+  margin-bottom: 1.25rem;
+}
+
+.about__heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 6vw, 5.25rem);
+  line-height: 0.92;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+  color: var(--white);
+  margin-bottom: 2rem;
+}
+
+.about__heading-red {
+  color: var(--red);
+  display: block;
+}
+
+.about__paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  max-width: 56ch;
+}
+
+.about__paragraph {
+  font-size: clamp(1rem, 1.35vw, 1.12rem);
+  line-height: 1.75;
+  color: rgba(245, 242, 239, 0.84);
+}
+
+.about__edu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.about__edu-item {
+  border-left: 2px solid var(--red);
+  padding-left: 1rem;
+}
+
+.about__edu-period {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  color: var(--accent-red);
+  text-transform: uppercase;
+}
+
+.about__edu-degree {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-top: 0.25rem;
+}
+
+.about__edu-inst {
+  font-size: 0.84rem;
+  color: var(--muted);
+  margin-top: 0.2rem;
+}
+
+.about__edu-score {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ivory);
+  margin-top: 0.35rem;
+}
+
+.about__visual {
+  position: relative;
+  max-width: 420px;
+  margin-inline: auto;
+}
+
+.about__frame {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(181, 18, 32, 0.35);
+  background: var(--charcoal);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85), 0 0 40px rgba(181, 18, 32, 0.14);
+}
+
+/* Dark crimson-charcoal duotone tint so the light wall blends into the Money Heist theme */
+.about__frame::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(
+    155deg,
+    rgba(181, 18, 32, 0.42) 0%,
+    rgba(53, 6, 9, 0.56) 62%,
+    rgba(8, 6, 6, 0.82) 100%
+  );
+  mix-blend-mode: multiply;
+  transition: opacity 0.4s ease;
+}
+
+/* Cinematic dark edge vignette */
+.about__frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 52% 44%, transparent 34%, rgba(8, 6, 6, 0.86) 100%),
+    linear-gradient(to top, rgba(8, 6, 6, 0.85) 0%, transparent 30%);
+}
+
+.about__img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.32) brightness(0.82);
+  transition: transform 0.7s var(--ease-cinematic), filter 0.5s ease;
+}
+
+.about__frame:hover .about__img {
+  transform: scale(1.04);
+  filter: grayscale(100%) contrast(1.42) brightness(0.9);
+}
+
+.about__stamp {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  z-index: 4;
+  padding: 0.4rem 0.75rem;
+  background: rgba(8, 6, 6, 0.88);
+  border: 1px solid var(--red);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  color: var(--white);
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__edu-grid {
+    grid-template-columns: 1fr;
+  }
+}

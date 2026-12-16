@@ -1,0 +1,87 @@
+.royal-mint-3d {
+  position: relative;
+  width: 100%;
+  height: clamp(420px, 56vh, 580px);
+  background: #060405;
+  overflow: hidden;
+}
+
+.royal-mint-3d__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.royal-mint-3d__tooltip {
+  position: absolute;
+  z-index: 8;
+  pointer-events: none;
+  transform: translate(-50%, -125%);
+  padding: 0.42rem 0.78rem;
+  background: rgba(8, 6, 6, 0.94);
+  border: 1px solid var(--accent-red);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.9);
+  white-space: nowrap;
+}
+
+.royal-mint-3d__tooltip-code {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.16em;
+  color: var(--accent-red);
+}
+
+.royal-mint-3d__tooltip-title {
+  font-family: var(--font-heading);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.royal-mint-3d__hud {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  z-index: 7;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.16em;
+  color: var(--ivory);
+  text-transform: uppercase;
+  background: rgba(8, 6, 6, 0.78);
+  padding: 0.34rem 0.68rem;
+  border: 1px solid var(--border);
+}
+
+.royal-mint-3d__hud-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-red);
+  animation: subtlePulse 1.6s ease-in-out infinite;
+}
+
+.royal-mint-3d__reset {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  z-index: 9;
+  padding: 0.38rem 0.75rem;
+  background: rgba(8, 6, 6, 0.88);
+  border: 1px solid var(--accent-red);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--white);
+  transition: background-color 0.2s ease;
+}
+
+.royal-mint-3d__reset:hover {
+  background: var(--red);
+}
