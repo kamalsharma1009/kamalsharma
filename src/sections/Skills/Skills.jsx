@@ -269,10 +269,6 @@ export default function Skills() {
               <ChevronRight size={15} />
             </button>
           </div>
-
-          <div className="newspaper-controls__hint">
-            AUTO-ADVANCING EVERY 5.5S (HOVER TO PAUSE) // ARROWS OR SWIPE TO BROWSE
-          </div>
         </div>
       </div>
     </section>

@@ -3,7 +3,7 @@ export const EXPERIENCE = [
     id: 'softspera',
     number: '01',
     fileCode: 'FILE #PA-01',
-    period: '2026 – PRESENT',
+    period: 'JUN 2026 – DEC 2026',
     company: 'Softspera Technology',
     role: 'Software Development Intern & Technical Trainer',
     location: 'Sangli, India',

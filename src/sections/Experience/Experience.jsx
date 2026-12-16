@@ -37,9 +37,6 @@ export default function Experience() {
           </div>
 
           <div className="experience-dossier__right">
-            <div className="experience-dossier__concept">
-              THE MISSION DOSSIER // PROFESSIONAL ASSIGNMENTS &amp; PERSONNEL RECORDS
-            </div>
             <p className="experience-dossier__sub">
               Every operation leaves a record. Every experience shapes the strategist.
             </p>
